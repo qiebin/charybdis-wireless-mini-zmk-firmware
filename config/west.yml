@@ -4,7 +4,9 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: 280Zo
       url-base: https://github.com/280Zo
-
+    - name: urob
+      url-base: https://github.com/urob
+      
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -16,6 +18,9 @@ manifest:
     - name: prospector-zmk-module
       remote: 280Zo
       revision: main
-
+    - name: zmk-leader-key
+      remote: urob
+      revision: main
+      
   self:
     path: config
