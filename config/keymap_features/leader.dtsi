@@ -5,6 +5,256 @@
             compatible = "zmk,behavior-leader-key";
             #binding-cells = <0>;
             ignore-keys = <LSHFT RSHFT>;
+
+            aite {
+                sequence = <A I T E>;
+                bindings = <&kp AT>;
+            }; // 艾特
+
+            bdff {
+                sequence = <B D F F>;
+                bindings = <&kp PRCNT>;
+            }; // 百分号
+
+            bq {
+                sequence = <B Q>;
+                bindings = <&kp LC(LA(LG(B)))>;
+            }; // 打开标签面板
+
+            bv {
+                sequence = <B V>;
+                bindings = <&kp LS(LA(LG(B)))>;
+            }; // 文件大爆炸
+
+            cd {
+                sequence = <C D>;
+                bindings = <&kp LC(LS(LA(LG(C))))>;
+            }; // 打开菜单：快捷键之王
+
+            dghc {
+                sequence = <D G H C>;
+                bindings = <&kp EQUAL>;
+            }; // 等号
+
+            dj {
+                sequence = <D J>;
+                bindings = <&kp LC(LA(LG(D)))>;
+            }; // 全键盘模拟鼠标点击
+
+            du {
+                sequence = <D U>;
+                bindings = <&kp LC(A)>;
+            }; // 段首
+
+            dw {
+                sequence = <D W>;
+                bindings = <&kp LC(E)>;
+            }; // 段尾
+
+            dy {
+                sequence = <D Y>;
+                bindings = <&kp LC(LA(LG(D)))>;
+            }; // 打印PDF
+
+            fy {
+                sequence = <F Y>;
+                bindings = <&kp LC(LA(LG(F)))>;
+            }; // 翻译DEVONthink标题
+
+            gb {
+                sequence = <G B>;
+                bindings = <&kp LG(W)>;
+            }; // 关闭窗口
+
+            gd {
+                sequence = <G D>;
+                bindings = <&kp LC(LA(LG(G)))>;
+            }; // 全键盘模拟鼠标滚动
+
+            gh {
+                sequence = <G H>;
+                bindings = <&kp LC(LS(E))>;
+            }; // 光标至段尾选中
+
+            gq {
+                sequence = <G Q>;
+                bindings = <&kp LC(LS(A))>;
+            }; // 光标至段首选中
+
+            hggh {
+                sequence = <H G G H>;
+                bindings = <&kp MINUS>;
+            }; // 横杠
+
+            ighc {
+                sequence = <I G H C>;
+                bindings = <&kp ASTRK>;
+            }; // 乘号
+
+            ix {
+                sequence = <I X>;
+                bindings = <&kp LG(Z)>;
+            }; // 撤销
+
+            iz {
+                sequence = <I Z>;
+                bindings = <&kp LS(LG(Z))>;
+            }; // 重做
+
+            jq {
+                sequence = <J Q>;
+                bindings = <&kp LG(X)>;
+            }; // 剪切
+
+            kb {
+                sequence = <K B>;
+                bindings = <&kp LG(C)>;
+            }; // 拷贝
+
+            lj {
+                sequence = <L J>;
+                bindings = <&kp LA(LG(C))>;
+            }; // 拷贝文件路径
+
+            mm {
+                sequence = <M M>;
+                bindings = <&kp LC(LA(LG(M)))>;
+            }; // 重命名文件
+
+            my {
+                sequence = <M Y>;
+                bindings = <&kp DLLR>;
+            }; // 美元
+
+            qd {
+                sequence = <Q D>;
+                bindings = <&kp LC(LS(LA(LG(Q))))>;
+            }; // 启动LaunchBar
+
+            qk {
+                sequence = <Q K>;
+                bindings = <&kp LS(LG(BSPC))>;
+            }; // 清空回收站
+
+            qv {
+                sequence = <Q V>;
+                bindings = <&kp T &kp T &kp I &kp M &kp E>;
+            }; // 添加笔记前缀：ttime
+
+            qx {
+                sequence = <Q X>;
+                bindings = <&kp LG(A)>;
+            }; // 全选
+
+            ss {
+                sequence = <S S>;
+                bindings = <&kp LG(F)>;
+            }; // 搜索
+
+            tjhc {
+                sequence = <T J H C>;
+                bindings = <&kp EXCL>;
+            }; // 叹号
+
+            tv {
+                sequence = <T V>;
+                bindings = <&kp LC(LS(LA(LG(T))))>;
+            }; // 跳转笔记
+
+            tozi {
+                sequence = <T O Z I>;
+                bindings = <&kp CARET>;
+            }; // 脱字符
+
+            ujiu {
+                sequence = <U J I U>;
+                bindings = <&kp LG(BSPC)>;
+            }; // 删除
+
+            uq {
+                sequence = <U Q>;
+                bindings = <&kp LC(LA(LG(U)))>;
+            }; // 保存书签
+
+            uuxm {
+                sequence = <U U X M>;
+                bindings = <&kp PIPE>;
+            }; // 竖线
+
+            uy {
+                sequence = <U Y>;
+                bindings = <&kp LC(LS(LA(LG(UP))))>;
+            }; // 段落上移
+
+            vd {
+                sequence = <V D>;
+                bindings = <&kp LC(LS(LA(LG(N1))))>;
+            }; // 整段选中
+
+            vjtp {
+                sequence = <V J T P>;
+                bindings = <&kp LG(V)>;
+            }; // 粘贴
+
+            xpgh {
+                sequence = <X P G H>;
+                bindings = <&kp BSLH>;
+            }; // 斜杠
+
+            xxhx {
+                sequence = <X X H X>;
+                bindings = <&kp UNDER>;
+            }; // 下划线
+
+            xy {
+                sequence = <X Y>;
+                bindings = <&kp LC(LS(LA(LG(DOWN))))>;
+            }; // 段落下移
+
+            yuhc {
+                sequence = <Y U H C>;
+                bindings = <&kp AMPS>;
+            }; // 与号
+
+            yoda {
+                sequence = <Y O D A>;
+                bindings = <&kp RBRC>;
+            }; // 右大括号
+
+            yoko {
+                sequence = <Y O K O>;
+                bindings = <&kp RPAR>;
+            }; // 右括号
+
+            yovs {
+                sequence = <Y O V S>;
+                bindings = <&kp RBKT>;
+            }; // 右中括号
+
+            zoda {
+                sequence = <Z O D A>;
+                bindings = <&kp LBRC>;
+            }; // 左大括号
+
+            zoko {
+                sequence = <Z O K O>;
+                bindings = <&kp LPAR>;
+            }; // 左括号
+
+            zu {
+                sequence = <Z U>;
+                bindings = <&kp LG(UP)>;
+            }; // 最上
+
+            zovs {
+                sequence = <Z O V S>;
+                bindings = <&kp LBKT>;
+            }; // 左中括号
+
+            zx {
+                sequence = <Z X>;
+                bindings = <&kp LG(DOWN)>;
+            }; // 最下
         };
     };
 };
