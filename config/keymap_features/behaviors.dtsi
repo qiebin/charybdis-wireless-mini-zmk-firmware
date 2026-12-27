@@ -4,6 +4,16 @@
 
 / {
     behaviors {
+        // Auto Shift: tap = lowercase, hold >= 200ms = shifted character.
+        as: auto_shift {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            quick-tap-ms = <0>;
+            flavor = "tap-preferred";
+            bindings = <&kp>, <&kp>;
+        };
+        
         // ht_num_func: homerow_mod {
         //     compatible = "zmk,behavior-hold-tap";
         //     #binding-cells = <2>;
