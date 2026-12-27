@@ -33,11 +33,9 @@
 };
 
 &trackball {
-  status = "okay";
+  status = "disabled";
 };
 
-/* Enable the trackball listener on the peripheral with the sensor */
 &trackball_split {
-  device = <&trackball>;
-  status = "okay";
+  status = "disabled";
 };
