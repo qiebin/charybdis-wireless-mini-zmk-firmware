@@ -1,0 +1,10 @@
+/* Leader-key behavior. Add sequence child nodes here as commands are defined. */
+/ {
+    behaviors {
+        leader: leader {
+            compatible = "zmk,behavior-leader-key";
+            #binding-cells = <0>;
+            ignore-keys = <LSHFT RSHFT>;
+        };
+    };
+};
