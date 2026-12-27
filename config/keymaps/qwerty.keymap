@@ -11,7 +11,11 @@
 #include "keymap_features/prospector_brightness.dtsi"
 #include "keymap_features/macros.dtsi"
 #include "keymap_features/behaviors.dtsi"
+#include "keymap_features/leader.dtsi"
 #include "keymap_features/combos.dtsi"
+
+// Auto Shift: tap for lowercase, hold for uppercase (200ms).
+#define AS(keycode) &as LS(keycode) keycode
 
 / {
 /* --- KEYMAP CONFIG --- */
@@ -52,13 +56,13 @@
             display-name = "Base";
             bindings = <
 // ╭───────────────┬────────────────┬────────────────┬─────────────────┬─────────────────┬──────╮  ╭──────┬──────────────────┬──────────────────┬─────────────────┬─────────────────┬─────────────╮
-    &kp TAB  &kp Q            &kp W            &kp E             &kp R             &kp T    &kp Y   &kp U              &kp I              &kp O             &kp P           &kp BSPC
+    &kp TAB  AS(Q)            AS(W)            AS(E)             AS(R)             AS(T)    AS(Y)   AS(U)              AS(I)              AS(O)             AS(P)           &kp BSPC
 // ├───────────────┼────────────────┼────────────────┼─────────────────┼─────────────────┼──────┤  ├──────┼──────────────────┼──────────────────┼─────────────────┼─────────────────┼─────────────┤
-    &kp LCTRL          &kp A  &kp S  &kp D  &kp F  &kp G    &kp H   &kp J  &kp K  &kp L  &kp SEMI   &kp SQT
+    &kp LCTRL          AS(A)  AS(S)  AS(D)  AS(F)  AS(G)    AS(H)   AS(J)  AS(K)  AS(L)  &kp SEMI   &kp SQT
 // ├───────────────┼────────────────┼────────────────┼─────────────────┼─────────────────┼──────┤  ├──────┼──────────────────┼──────────────────┼─────────────────┼─────────────────┼─────────────┤
-    &kp LSHFT       &kp Z            &kp X            &kp C             &kp V             &kp B    &kp N   &kp M              &kp COMMA          &kp DOT        &kp FSLH          &kp DEL
+    &kp LSHFT       AS(Z)            AS(X)            AS(C)             AS(V)             AS(B)    AS(N)   AS(M)              &kp COMMA          &kp DOT        &kp FSLH          &kp DEL
 // ╰───────────────┴────────────────┴────────────────┼─────────────────┼─────────────────┼──────┤  ├──────┼──────────────────┼──────────────────┴─────────────────┴─────────────────┴─────────────╯
-                                                             &kp LGUI   &kp SPACE  &mo 1   &kp ENTER  &kp ENTER  &kp RALT
+                                                             &kp LGUI   &kp SPACE  &mo 1   &leader    &kp ENTER  &kp RALT
                                                          // ╰──────────────────┴─────────┴──────╯  ╰──────────┴──────────────╯
             >;
         };
