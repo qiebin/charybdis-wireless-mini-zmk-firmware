@@ -10,7 +10,6 @@
     chosen {
         zmk,kscan           = &kscan0;
         zmk,physical-layout = &charybdis_physical_layout;
-        zmk,input-device    = &trackball_split;
     };
 
     kscan0: kscan_1 {
@@ -75,9 +74,9 @@
 #include "../../config/trackball/charybdis_pointer.dtsi"
 
 &trackball_split {
-    status = "okay";
+    status = "disabled";
 };
 
 &trackball_listener {
-    status = "okay";
+    status = "disabled";
 };
